@@ -63,6 +63,10 @@ form.onsubmit=async e=>{
     form.reset();lastSubmission="";
     form.hidden=true;byId("receipt").hidden=false;
     byId("success").focus();byId("receipt").scrollIntoView();
+    if(pdfUrl){
+      byId("download-help").hidden=false;
+      try{downloadPDF()}catch{ /* El registro ya está confirmado. Se puede reintentar la descarga. */ }
+    }
   }catch{
     byId("status").textContent="No pudimos confirmar el registro. Reintenta sin modificar los datos ni recargar la página para evitar duplicados. Si el problema continúa, escribe a checkai.app@gmail.com.";
   }finally{clearTimeout(timer);busy=false;byId("all").disabled=false}
@@ -70,7 +74,7 @@ form.onsubmit=async e=>{
 let pdfUrl;
 function displayPDF(base64){
   try{
-    if(!base64)throw Error();
+    if(!base64 || !base64.startsWith("JVBERi0"))throw Error();
     const bytes=Uint8Array.from(atob(base64),c=>c.charCodeAt(0));
     pdfUrl=URL.createObjectURL(new Blob([bytes],{type:"application/pdf"}));
     if(navigator.pdfViewerEnabled && window.innerWidth>=850){
@@ -87,12 +91,14 @@ function displayPDF(base64){
     byId("copy").parentElement.open=true;
   }
 }
-byId("save").onclick=()=>{
+function downloadPDF(){
   const link=document.createElement("a");
   link.href=pdfUrl;
   link.download=receipt.id+".pdf";
-  link.click();
-};
+  document.body.append(link);
+  try{link.click()}finally{link.remove()}
+}
+byId("save").onclick=downloadPDF;
 byId("print").onclick=()=>{
   if(pdfUrl)window.open(pdfUrl,"_blank","noopener,noreferrer");
   else window.print();
