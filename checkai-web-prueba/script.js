@@ -1,7 +1,10 @@
-const toggle=document.querySelector('.menu-toggle');
-const nav=document.querySelector('.main-nav');
-toggle?.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú')});
-nav?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}));
-document.getElementById('year').textContent=new Date().getFullYear();
-const observer=new IntersectionObserver((entries)=>{entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}})},{threshold:.08});
-document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+const menu=document.querySelector('#menu'),button=document.querySelector('#toggle');
+function show(open){
+ menu.classList.toggle('open',open);
+ button.setAttribute('aria-expanded',String(open));
+ button.textContent=open?'×':'☰';
+}
+button.onclick=()=>show(!menu.classList.contains('open'));
+document.addEventListener('click',e=>{if(!button.contains(e.target))show(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){show(false);button.focus()}});
+document.querySelector('#year').textContent=new Date().getFullYear();
