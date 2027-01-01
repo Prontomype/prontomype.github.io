@@ -49,7 +49,7 @@ body{--cyan:#00f2f5;--ocean:radial-gradient(ellipse at 80% 60%,#0644a6,transpare
 @media(max-width:900px){#retos .negocio{max-width:520px;justify-self:center;order:2}}
 
 /* Alternancia de secciones claras y azules */
-#solucion,#planes{background:#fff;color:var(--ink)}
+#solucion,#planes{background:linear-gradient(115deg,#f6fcff 25%,#dff4ff);color:var(--ink)}
 #solucion label,#solucion em,#planes label,#solucion summary:after{color:var(--teal)}
 #solucion details{border-color:#cddced;color:#354c6d}
 #solucion summary{color:var(--ink)}
