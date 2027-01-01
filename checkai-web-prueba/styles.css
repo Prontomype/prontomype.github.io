@@ -48,26 +48,26 @@ body{--cyan:#00f2f5;--ocean:radial-gradient(ellipse at 80% 60%,#0644a6,transpare
 #retos strong{display:block;color:#061a49;font-size:18px;margin-bottom:3px}
 @media(max-width:900px){#retos .negocio{max-width:520px;justify-self:center;order:2}}
 
-/* Superficies claras para ejemplos y video. */
-.ejemplo,#video .tag{color:var(--teal)}
-#retos li:before{color:#005d72;background:#c9f9ff}
-#retos h2,#video h2{color:var(--ink)}
-#video{background:linear-gradient(115deg,#f6fcff 25%,#dff4ff)}
-#video iframe{border-color:var(--night);box-shadow:0 0 0 2px #07cedd,0 18px 48px #00276825}
-#video .btn,.cards .btn{background:var(--ink);color:var(--cyan)}
-#video .btn:hover,.cards .btn:hover{background:#063887;color:white}
-/* Comparación de planes sobre fondo azul. */
-#planes{position:relative;isolation:isolate;color:white}
-#planes:before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);background:var(--ocean);z-index:-1}
-main{overflow:clip}
-#planes label{color:var(--cyan)}
-#planes p,#planes>small{color:#e1efff}
-#planes article{color:var(--ink);background:linear-gradient(180deg,#eaf8ff,white 37%);border:0;border-top:5px solid var(--cyan)}
+/* Alternancia de secciones claras y azules */
+#solucion,#planes{background:#fff;color:var(--ink)}
+#solucion label,#solucion em,#planes label,#solucion summary:after{color:var(--teal)}
+#solucion details{border-color:#cddced;color:#354c6d}
+#solucion summary{color:var(--ink)}
+#solucion summary:hover{color:var(--teal);opacity:1}
+#video{background:var(--ocean);color:white}
+#video .tag{color:var(--cyan)}
+#video iframe{border-color:var(--night);box-shadow:0 0 0 2px #07cedd,0 18px 48px #00113466}
+#video .btn{background:var(--cyan);color:var(--ink)}
+#video .btn:hover{background:#75ffff;opacity:1}
+.cards .btn{background:var(--ink);color:var(--cyan)}
+.cards .btn:hover{background:#063887;color:white}
+#planes p,#planes>small{color:#405574}
+#planes article{color:var(--ink);background:linear-gradient(180deg,#eaf8ff,white 37%);border:1px solid #d5e5f5;border-top:5px solid var(--cyan)}
 #planes article h3{color:#003781}
 #planes article .price{color:var(--ink)}
 #planes article dd{color:#003675}
 .end{background:var(--night);border-top:1px solid #64e8ff40}
-footer{background:#001338}
+footer{background:var(--night)}
 .social a{background:#e8faff}
 .social a:hover{background:var(--cyan)}
 summary{display:flex;justify-content:space-between;align-items:center;gap:12px}
@@ -84,11 +84,11 @@ summary:after{flex:none}
 #retos p,#retos li{color:#e1eeff}
 #retos li::before{background:var(--cyan);color:var(--night)}
 .access{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:800;white-space:nowrap}
-.contact-link:hover{color:var(--cyan)}
-.mobile-contact{display:none}
+
+
 @media(max-width:1050px){.access{gap:14px}.access .btn{padding-inline:15px}}
 @media(max-width:900px){.access{margin-left:auto}}
-@media(max-width:600px){.contact-link{display:none}.mobile-contact{display:block}.access .btn{padding-inline:12px}}
+@media(max-width:600px){.access .btn{padding-inline:12px}}
 @media(max-width:370px){.access .btn{padding-inline:9px}}
 
 /* Lema de portada */
