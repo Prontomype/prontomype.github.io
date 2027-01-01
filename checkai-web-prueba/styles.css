@@ -83,3 +83,10 @@ summary:after{flex:none}
 #retos .ejemplo::after{content:"";display:block;width:52px;height:3px;border-radius:4px;background:#ffed00;margin-top:8px}
 #retos p,#retos li{color:#e1eeff}
 #retos li::before{background:var(--cyan);color:var(--night)}
+.access{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:800;white-space:nowrap}
+.contact-link:hover{color:var(--cyan)}
+.mobile-contact{display:none}
+@media(max-width:1050px){.access{gap:14px}.access .btn{padding-inline:15px}}
+@media(max-width:900px){.access{margin-left:auto}}
+@media(max-width:600px){.contact-link{display:none}.mobile-contact{display:block}.access .btn{padding-inline:12px}}
+@media(max-width:370px){.access .btn{padding-inline:9px}}
