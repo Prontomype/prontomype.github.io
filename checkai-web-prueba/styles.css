@@ -6,3 +6,9 @@
 @media(max-width:540px){.cards{grid-template-columns:1fr}.cards article{padding:22px}.cards dl div{display:flex;justify-content:space-between;gap:8px}.cards dd{text-align:right}.price{margin:10px 0}.chart{font-size:14px}.video i{padding:7px 8px 7px 10px}.video{gap:6px}.actions{gap:12px}.actions .btn{padding:11px 15px;gap:6px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .foot>div,.split>div,.stats>div,article{min-width:0}@media(max-width:370px){.actions{flex-wrap:wrap}.social{gap:9px}.bar .btn{font-size:11px;padding:8px}.bar{width:95%}}
+#video{background:linear-gradient(125deg,#fff 20%,#e7f6ff);scroll-margin-top:8px}
+#video .block{padding-block:clamp(48px,5vw,80px)}
+#video .tag{color:#0058bb}
+#video .btn{margin-top:10px;background:var(--night);color:white}
+#video iframe{display:block;width:min(100%,350px,41vh);aspect-ratio:9/16;height:auto;justify-self:center;border:7px solid white;border-radius:26px;background:#001748;box-shadow:0 20px 55px #0026652b}
+@media(max-height:560px){#video iframe{width:min(100%,280px)}}
