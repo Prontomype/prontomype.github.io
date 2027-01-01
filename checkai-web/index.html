@@ -1,287 +1,62 @@
 <!doctype html>
 <html lang="es">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="CheckAI: plataforma digital de gestión para MYPE. Ventas, cobros, clientes, publicaciones, reportes e inteligencia artificial en un solo lugar." />
-  <meta name="theme-color" content="#3119ff" />
-  <title>CheckAI | Ordena tu negocio. La IA trabaja por ti.</title>
-  <link rel="icon" type="image/svg+xml" sizes="any" href="assets/checkai-favicon-v2.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CheckAI organiza ventas, compras, cobros, inventario y decisiones de tu negocio con inteligencia artificial.">
+  <meta name="theme-color" content="#001748">
+  <title>CheckAI | Gestión para las MYPE del Perú</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071345'/%3E%3Crect x='11' y='20' width='42' height='30' rx='13' fill='%2313c6ef'/%3E%3Crect x='16' y='25' width='32' height='20' rx='9' fill='%232f36d8'/%3E%3Ccircle cx='25' cy='35' r='3' fill='white'/%3E%3Ccircle cx='39' cy='35' r='3' fill='white'/%3E%3Cpath d='M32 20V12' stroke='%2313c6ef' stroke-width='4'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%2313c6ef'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css?v=15">
 </head>
-<body>
-  <header class="site-header" id="top">
-    <div class="container nav-wrap">
-      <a class="brand" href="#top" aria-label="CheckAI inicio">
-        <img src="assets/checkai-logo.png" alt="CheckAI" />
-      </a>
-      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
-        <span></span><span></span><span></span>
-      </button>
-      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
-        <a href="#beneficios">Beneficios</a>
-        <a href="#video">Video</a>
-        <a href="#ia">Asistente IA</a>
-        <a href="#planes">Planes</a>
-        <a href="#equipo">Equipo</a>
-        <a class="btn btn-sm btn-outline" href="#contacto">Contáctanos</a>
-        <a class="btn btn-sm btn-primary" href="https://prontomype.github.io/MVP/" target="_blank" rel="noopener noreferrer">Conoce CheckAI</a>
-      </nav>
+<body id="inicio">
+<header><div class="wrap bar">
+<a class="brand" href="#inicio" aria-label="CheckAI, inicio"><svg viewBox="0 0 42 38" aria-hidden="true"><g fill="currentColor"><circle cx="21" cy="5" r="4"/><path d="M19 6h4v8h-4z"/><rect x="2" y="13" width="38" height="22" rx="11" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="14" cy="24" r="3"/><circle cx="28" cy="24" r="3"/></g></svg>Check<b>AI</b></a>
+<nav id="menu"><a href="#inicio">Inicio</a><a href="#video">Conoce CheckAI</a><a href="#planes">Planes</a><a href="#contacto">Contáctanos</a></nav>
+<div class="access"><a class="btn" href="https://check-ai-demo.pages.dev/">Login/Registro</a></div><button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Menú">☰</button>
+</div></header>
+<main>
+<section class="hero">
+<div class="wrap"><div class="intro"><span class="tag">Gestión con IA para las MYPE del Perú</span>
+<h1><em>Digitaliza, crece</em><br>y abre las puertas<br>al <em class="mark">crédito</em> empresarial</h1>
+<p>Controla tus ventas, compras e inventario en un solo lugar. La IA de CheckAI te ayuda a entender tus números y decidir qué hacer después.</p>
+<div class="actions"><a class="btn" href="#planes">Ver planes <span>↓</span></a><a class="video" href="#video"><i>▶</i> Ver presentación</a></div></div>
+<div class="cover"><img class="shop" src="portada-checkai.png" alt="Emprendedora con CheckAI en su laptop y celular." width="1254" height="1254" fetchpriority="high"><div class="slogan"><svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><circle cx="37" cy="32" r="23"/><path d="M37 18v15l10 5M3 22h7M1 32h6M3 42h7"/></svg><span>Organiza, controla y potencia<strong>tu negocio.</strong></span></div></div></div></section>
+<section id="solucion"><div class="wrap block split"><div><label>La solución</label><h2>Todo tu negocio <em>en un solo lugar</em></h2>
+<p>Registra compras y ventas, revisa tu inventario y lleva las cuentas de tus clientes desde el celular o la computadora.</p>
+<details open><summary>Aumenta tus ventas</summary>Identifica qué productos se venden más y prepara campañas con ayuda de la IA.</details>
+<details><summary>Reduce tus gastos</summary>Compara las compras con el movimiento de tu inventario para evitar pedidos innecesarios.</details>
+<details><summary>Toma mejores decisiones</summary>Consulta tus reportes de ventas y gastos y reúne información para solicitar crédito.</details>
+<details><summary>Proyecciones de ventas con IA</summary>La IA usa tus ventas anteriores para estimar cuánto podrías vender la próxima semana. Así puedes planificar qué productos reponer y en qué cantidad.</details>
+<details><summary>Facturas y boletas electrónicas con SUNAT</summary>Emite una boleta electrónica para la compra de un cliente o una factura electrónica cuando una empresa te la solicite.</details></div>
+<img loading="lazy" src="plataforma.webp" alt="Panel de CheckAI en computadora y celular con ventas, compras, reportes, facturación SUNAT e IA"></div></section>
+<section id="video" class="dark" aria-labelledby="video-title">
+  <div class="wrap block split">
+    <div>
+      <span class="tag">Conoce CheckAI</span>
+      <h2 id="video-title">Mira cómo CheckAI simplifica la gestión de tu negocio</h2>
+      <p>¿Cuánto stock te queda? ¿Cuándo conviene comprar más? Descubre cómo usar tus datos de ventas e inventario para decidir qué reponer y cuándo hacerlo.</p>
+      <a class="btn" href="https://youtube.com/shorts/ZRpZ2hn0xKc" target="_blank" rel="noopener">Ver en YouTube ↗</a>
     </div>
-  </header>
+    <iframe src="https://www.youtube.com/embed/ZRpZ2hn0xKc" title="Video de presentación de CheckAI" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+</section>
+<section class="center" id="planes"><div class="wrap block"><label>Planes CheckAI</label><h2>Elige tu plan</h2><p>Todos incluyen compras, ventas, clientes e inventario. Precios mensuales por empresa.</p>
+<div class="cards"><article><h3>Gratis</h3><span>Empieza hoy</span><div class="price">S/ 0 <small>siempre gratis</small></div><a class="btn" href="mailto:checkai.app@gmail.com?subject=Quiero%20conocer%20el%20plan%20Gratis%20de%20CheckAI">Consultar plan ↗</a><dl><div><dt>Administración</dt><dd>Ventas, compras y productos</dd></div><div><dt>Reportes y estadísticas</dt><dd>Básicos</dd></div><div><dt>Publicación en redes sociales</dt><dd>No incluye</dd></div><div><dt>Inteligencia artificial</dt><dd>No incluye</dd></div><div><dt>Facturas electrónicas SUNAT</dt><dd>Hasta 200 al mes</dd></div><div><dt>Usuarios por empresa</dt><dd>1</dd></div><div><dt>Financiamiento empresarial</dt><dd>No incluye</dd></div></dl></article><article><h3>Base</h3><span>Organiza tu negocio</span><div class="price">S/ 29 <small>al mes</small></div><a class="btn" href="mailto:checkai.app@gmail.com?subject=Quiero%20conocer%20el%20plan%20Base%20de%20CheckAI">Consultar plan ↗</a><dl><div><dt>Administración</dt><dd>Ventas, compras y productos</dd></div><div><dt>Reportes y estadísticas</dt><dd>Detallados</dd></div><div><dt>Publicación en redes sociales</dt><dd>No incluye</dd></div><div><dt>Inteligencia artificial</dt><dd>Básica</dd></div><div><dt>Facturas electrónicas SUNAT</dt><dd>Ilimitadas</dd></div><div><dt>Usuarios por empresa</dt><dd>2</dd></div><div><dt>Financiamiento empresarial</dt><dd>Sí</dd></div></dl></article><article><h3>Ventas</h3><span>Analiza y vende más</span><div class="price">S/ 49 <small>al mes</small></div><a class="btn" href="mailto:checkai.app@gmail.com?subject=Quiero%20conocer%20el%20plan%20Ventas%20de%20CheckAI">Consultar plan ↗</a><dl><div><dt>Administración</dt><dd>Ventas, compras y productos</dd></div><div><dt>Reportes y estadísticas</dt><dd>Análisis de ventas</dd></div><div><dt>Publicación en redes sociales</dt><dd>Sí</dd></div><div><dt>Inteligencia artificial</dt><dd>Mayor capacidad</dd></div><div><dt>Facturas electrónicas SUNAT</dt><dd>Ilimitadas</dd></div><div><dt>Usuarios por empresa</dt><dd>3</dd></div><div><dt>Financiamiento empresarial</dt><dd>Sí</dd></div></dl></article><article><h3>Crece</h3><span>Gestiona y factura</span><div class="price">S/ 79 <small>al mes</small></div><a class="btn" href="mailto:checkai.app@gmail.com?subject=Quiero%20conocer%20el%20plan%20Crece%20de%20CheckAI">Consultar plan ↗</a><dl><div><dt>Administración</dt><dd>Ventas, compras y productos</dd></div><div><dt>Reportes y estadísticas</dt><dd>Análisis integral</dd></div><div><dt>Publicación en redes sociales</dt><dd>Sí</dd></div><div><dt>Inteligencia artificial</dt><dd>Avanzada</dd></div><div><dt>Facturas electrónicas SUNAT</dt><dd>Ilimitadas</dd></div><div><dt>Usuarios por empresa</dt><dd>5</dd></div><div><dt>Financiamiento empresarial</dt><dd>Sí</dd></div></dl></article></div><small>El otorgamiento de crédito depende de la evaluación de la entidad financiera.</small></div></section>
+<section class="dark center end"><div class="wrap"><h2>¿Qué necesita tu negocio?</h2><p>Cuéntanos cómo lo gestionas hoy y te ayudamos a elegir un plan.</p><a class="btn" href="https://wa.me/51999772830">Hablar por WhatsApp ↗</a></div></section>
+</main><footer id="contacto"><div class="wrap"><div class="foot">
+<div><a class="brand" href="#inicio" aria-label="CheckAI, inicio"><svg viewBox="0 0 42 38" aria-hidden="true"><g fill="currentColor"><circle cx="21" cy="5" r="4"/><path d="M19 6h4v8h-4z"/><rect x="2" y="13" width="38" height="22" rx="11" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="14" cy="24" r="3"/><circle cx="28" cy="24" r="3"/></g></svg>Check<b>AI</b></a></div>
+<div><h3>Contacto</h3><a class="line" href="mailto:checkai.app@gmail.com">checkai.app@gmail.com</a><a class="line" href="https://wa.me/51999772830">WhatsApp · +51 999 772 830</a></div>
+<div><h3>Síguenos</h3><div class="social">
+<a href="https://www.facebook.com/checkaiapp/" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 22V13h3l.5-4H14V7q0-2 2-2h2V2h-4q-4 0-4 5v2H7v4h3v9z"/></svg></a>
+<a href="https://www.instagram.com/checkai.app" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><g stroke="currentColor" fill="none" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.6" r="1.3"/></svg></a>
+<a href="https://www.linkedin.com/company/checkai/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="5" r="2.2"/><path d="M3 9h4v12H3zm6 0h4v1.7C15 7 21 8 21 13v8h-4v-7q0-4-4-1v8H9z"/></svg></a>
+<a href="https://www.youtube.com/@App-CheckAI" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M5 5Q1 5 1 12t4 7h14q4 0 4-7t-4-7zM10 8l6 4-6 4z"/></svg></a>
+<a href="https://www.tiktok.com/@checkai_app" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2h3q.5 4 5 5v3q-3 0-5-2v8a7 7 0 1 1-8-7v4a3 3 0 1 0 4 3V2Z"/></svg></a>
+</div></div></div>
+<div class="copy">© <span id="year"></span> CheckAI <a href="#inicio">Volver arriba ↑</a></div></div></footer>
 
-  <main>
-    <section class="hero section-pad">
-      <div class="hero-orb hero-orb-1"></div>
-      <div class="hero-orb hero-orb-2"></div>
-      <div class="container hero-grid">
-        <div class="hero-copy reveal">
-          <span class="eyebrow"><span class="dot"></span> MVP 2026 · Gestión + Inteligencia Artificial</span>
-          <h1>Ordena tu negocio.<br><span>La IA trabaja por ti.</span></h1>
-          <p class="hero-lead">Gestiona ventas, cobros, clientes, productos, publicaciones y reportes desde un solo lugar. CheckAI convierte la información de tu negocio en recomendaciones simples para decidir mejor.</p>
-          <div class="hero-actions">
-            <a class="btn btn-primary btn-lg" href="https://prontomype.github.io/MVP/" target="_blank" rel="noopener noreferrer">Probar CheckAI <span aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost btn-lg" href="#como-funciona">Ver cómo funciona</a>
-          </div>
-          <div class="hero-note">
-            <span class="status-pulse"></span>
-            <span>Actualmente en etapa de validación del MVP.</span>
-          </div>
-        </div>
-        <div class="hero-media reveal delay-1">
-          <div class="media-glow"></div>
-          <img src="assets/hero-checkai.webp" alt="CheckAI en laptop y celular" />
-        </div>
-      </div>
-      <div class="container feature-strip reveal delay-2" aria-label="Funciones principales">
-        <span>Ventas</span><i></i><span>Cobros</span><i></i><span>Clientes</span><i></i><span>Publicaciones</span><i></i><span>Reportes</span><i></i><span>IA</span>
-      </div>
-    </section>
-
-    <section class="video-section section-pad-sm" id="video">
-      <div class="container video-grid">
-        <div class="video-copy reveal">
-          <span class="kicker">CONOCE CHECKAI</span>
-          <h2>Mira cómo CheckAI simplifica la gestión de tu negocio.</h2>
-          <p>Descubre en este video cómo CheckAI reúne la información de tu empresa y la convierte en herramientas simples para gestionar y decidir mejor.</p>
-          <a class="btn btn-primary btn-lg" href="https://prontomype.github.io/MVP/" target="_blank" rel="noopener noreferrer">Probar el MVP <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="video-frame reveal delay-1">
-          <iframe src="https://www.youtube.com/embed/ZRpZ2hn0xKc" title="Video explicativo de CheckAI" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-        </div>
-      </div>
-    </section>
-
-    <section class="problem section-pad-sm" id="beneficios">
-      <div class="container">
-        <div class="section-heading reveal">
-          <span class="kicker">EL PROBLEMA</span>
-          <h2>Tu negocio no debería depender de cinco herramientas distintas.</h2>
-          <p>CheckAI está pensado para la realidad de las micro y pequeñas empresas: menos complejidad, más control y una experiencia fácil de usar.</p>
-        </div>
-        <div class="cards-3">
-          <article class="pain-card reveal">
-            <div class="icon-box blue">01</div>
-            <h3>Herramientas dispersas</h3>
-            <p>WhatsApp, hojas de cálculo, redes sociales y registros separados terminan fragmentando la información.</p>
-          </article>
-          <article class="pain-card reveal delay-1">
-            <div class="icon-box purple">02</div>
-            <h3>Digitalización complicada</h3>
-            <p>Configuraciones previas, tiempo de implementación y conocimiento técnico pueden convertirse en una barrera.</p>
-          </article>
-          <article class="pain-card reveal delay-2">
-            <div class="icon-box mint">03</div>
-            <h3>Software poco adaptado</h3>
-            <p>Muchas soluciones fueron diseñadas para empresas más grandes, con procesos y costos que no siempre se ajustan a una MYPE.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="product section-pad" id="como-funciona">
-      <div class="container product-grid">
-        <div class="phone-stage reveal">
-          <div class="phone-backdrop"></div>
-          <img src="assets/phone-ui.webp" alt="Interfaz móvil de CheckAI" />
-        </div>
-        <div class="product-copy reveal delay-1">
-          <span class="kicker">TODO DESDE EL CELULAR</span>
-          <h2>Tu negocio, organizado en un solo lugar.</h2>
-          <p>Registra operaciones, consulta información y accede a herramientas de gestión desde una experiencia creada para ser directa.</p>
-          <div class="feature-list">
-            <div class="feature-row">
-              <div class="feature-icon fi-blue">▣</div>
-              <div><h3>Ventas, cobros y clientes</h3><p>La operación diaria visible y ordenada.</p></div>
-            </div>
-            <div class="feature-row">
-              <div class="feature-icon fi-purple">⌂</div>
-              <div><h3>Precio por empresa</h3><p>Planes planteados por negocio, no por usuario.</p></div>
-            </div>
-            <div class="feature-row">
-              <div class="feature-icon fi-mint">↗</div>
-              <div><h3>Cobros integrados</h3><p>Propuesta de integración con Yape, Plin y bancos.</p></div>
-            </div>
-            <div class="feature-row">
-              <div class="feature-icon fi-violet">✦</div>
-              <div><h3>Marketing e insights con IA</h3><p>Mensajes, publicaciones, análisis y recomendaciones.</p></div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="ai-section section-pad" id="ia">
-      <div class="container ai-grid">
-        <div class="ai-copy reveal">
-          <span class="kicker light">ASISTENTE IA</span>
-          <h2>No solo registres información.<br>Úsala para decidir.</h2>
-          <p>El diferencial de CheckAI es convertir los datos del negocio en respuestas claras y acciones concretas.</p>
-          <div class="prompt-chips" role="group" aria-label="Ejemplos de preguntas">
-            <button data-prompt="ventas">¿Cómo van mis ventas?</button>
-            <button data-prompt="producto">¿Qué producto promociono?</button>
-            <button data-prompt="clientes">¿Qué clientes no han vuelto?</button>
-            <button data-prompt="post">Crea una publicación</button>
-          </div>
-        </div>
-        <div class="chat-card reveal delay-1" aria-live="polite">
-          <div class="chat-head">
-            <div class="bot-avatar"><img src="assets/checkai-logo.png" alt="Logo de CheckAI" /></div>
-            <div><strong>CheckAI</strong><span>Asistente de negocio</span></div>
-            <div class="online-dot"></div>
-          </div>
-          <div class="chat-body" id="chat-body">
-            <div class="bubble user">¿Qué producto debería promocionar esta semana?</div>
-            <div class="bubble bot"><span class="spark">✦</span><span>Tu producto con mejor tendencia es <strong>Polo básico negro</strong>. Tiene buena rotación y suficiente stock. Una promoción esta semana podría ayudarte a aprovechar esa demanda.</span></div>
-          </div>
-          <div class="chat-input"><span>Pregunta sobre tu negocio…</span><button aria-label="Enviar">↑</button></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="dashboard section-pad">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <span class="kicker">VISIÓN COMPLETA</span>
-          <h2>Lo importante, visible de un vistazo.</h2>
-          <p>Ventas, pendientes, clientes, productos, alertas e insights en una sola vista.</p>
-        </div>
-        <div class="dashboard-frame reveal delay-1">
-          <img src="assets/dashboard-ui.webp" alt="Dashboard de CheckAI" />
-        </div>
-      </div>
-    </section>
-
-    <section class="steps section-pad-sm">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <span class="kicker">CÓMO EMPEZAR</span>
-          <h2>Simple desde el primer día.</h2>
-        </div>
-        <div class="steps-grid">
-          <article class="step reveal"><span>1</span><h3>Crea tu cuenta</h3><p>Accede al MVP y configura los datos básicos de tu negocio.</p></article>
-          <article class="step reveal delay-1"><span>2</span><h3>Registra tu operación</h3><p>Ventas, cobros, clientes, productos y publicaciones.</p></article>
-          <article class="step reveal delay-2"><span>3</span><h3>Consulta a CheckAI</h3><p>Convierte tus datos en reportes, insights y recomendaciones.</p></article>
-        </div>
-      </div>
-    </section>
-
-    <section class="pricing section-pad" id="planes">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <span class="kicker">PLANES PROPUESTOS</span>
-          <h2>Empieza gratis. Crece cuando lo necesites.</h2>
-          <p>La estructura de planes corresponde a la propuesta presentada en el pitch de CheckAI.</p>
-        </div>
-        <div class="pricing-grid">
-          <article class="price-card reveal">
-            <div class="plan-name">Gratis</div>
-            <div class="price"><small>S/</small>0</div>
-            <p>Empieza hoy</p>
-            <ul><li>Compras</li><li>Ventas</li><li>Publicaciones</li><li>Reportes</li><li>1 usuario</li></ul>
-            <a href="https://prontomype.github.io/MVP/" target="_blank" rel="noopener noreferrer" class="btn btn-block btn-outline">Conoce CheckAI</a>
-          </article>
-          <article class="price-card reveal delay-1">
-            <div class="plan-name">Base</div>
-            <div class="price"><small>S/</small>29<span>/mes</span></div>
-            <p>Lo esencial</p>
-            <ul><li>Compras y ventas</li><li>Publicaciones y reportes</li><li>Gastos e inventario</li><li>3 usuarios</li><li>Asistente con IA</li></ul>
-            <a href="#contacto" class="btn btn-block btn-soft">Me interesa</a>
-          </article>
-          <article class="price-card featured reveal delay-2">
-            <div class="popular">Más popular</div>
-            <div class="plan-name">Ventas</div>
-            <div class="price"><small>S/</small>49<span>/mes</span></div>
-            <p>Vende más</p>
-            <ul><li>Compras y ventas</li><li>Publicaciones y reportes</li><li>Gastos e inventario</li><li>3 usuarios</li><li>Asistente con IA</li></ul>
-            <a href="#contacto" class="btn btn-block btn-primary">Me interesa</a>
-          </article>
-          <article class="price-card reveal delay-3">
-            <div class="plan-name">Crece</div>
-            <div class="price"><small>S/</small>79<span>/mes</span></div>
-            <p>Lleva tu negocio al siguiente nivel</p>
-            <ul><li>Compras y ventas</li><li>Gastos e inventario</li><li>3 usuarios</li><li>Asistente con IA</li><li>Integración con SUNAT</li></ul>
-            <a href="#contacto" class="btn btn-block btn-soft">Me interesa</a>
-          </article>
-        </div>
-        <p class="pricing-note reveal">* Precios y alcance mostrados según la propuesta de planes del pitch 2026; pueden ajustarse durante la validación del producto.</p>
-      </div>
-    </section>
-
-    <section class="team section-pad" id="equipo">
-      <div class="container">
-        <div class="section-heading centered reveal">
-          <span class="kicker">EL TALENTO DETRÁS DE LA SOLUCIÓN</span>
-          <h2>Nuestro equipo</h2>
-          <p>Experiencia en estrategia, producto, desarrollo e infraestructura cloud.</p>
-        </div>
-        <div class="team-grid">
-          <article class="team-card reveal">
-            <img src="assets/nadia.webp" alt="Nadia" />
-            <div><h3>Nadia</h3><span>CEO · Gerente General</span><p>Visión estratégica, comercial, banca y transformación digital.</p></div>
-          </article>
-          <article class="team-card reveal delay-1">
-            <img src="assets/patricia.webp" alt="Patricia" />
-            <div><h3>Patricia</h3><span>CPO · Directora de Producto</span><p>Finanzas, gestión de productos y evolución durante todo su ciclo de vida.</p></div>
-          </article>
-          <article class="team-card reveal delay-2">
-            <img src="assets/leandro.webp" alt="Leandro" />
-            <div><h3>Leandro</h3><span>Desarrollador Full Stack</span><p>Arquitectura SaaS, integraciones, IA, desarrollo de MVP y testeo.</p></div>
-          </article>
-          <article class="team-card reveal delay-3">
-            <img src="assets/jan.webp" alt="Jan" />
-            <div><h3>Jan</h3><span>Ingeniero Cloud</span><p>Diseño, implementación y optimización de infraestructura y servicios en la nube.</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="final-cta section-pad-sm" id="contacto">
-      <div class="container cta-panel reveal">
-        <div class="cta-copy">
-          <img src="assets/checkai-logo.png" alt="Logo de CheckAI" />
-          <div><span class="kicker light">CHECKAI</span><h2>Tu negocio puede ser más simple.</h2><p>Conoce el MVP y ayúdanos a construir una herramienta realmente útil para las MYPE.</p><div class="social-links"><a href="https://www.facebook.com/checkaiapp/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/checkai.app" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
-        </div>
-        <div class="cta-actions">
-          <a class="btn btn-white btn-lg" href="https://prontomype.github.io/MVP/" target="_blank" rel="noopener noreferrer">Conocer CheckAI</a>
-          <a class="btn btn-glass btn-lg" href="mailto:prontopymes@gmail.com">prontopymes@gmail.com</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="container footer-wrap">
-      <a class="brand footer-brand" href="#top"><img src="assets/checkai-logo.png" alt="CheckAI" /></a>
-      <p>Ordena tu negocio. La IA trabaja por ti.</p>
-      <div class="footer-links"><a href="mailto:prontopymes@gmail.com">Correo</a><a href="https://www.facebook.com/checkaiapp/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.instagram.com/checkai.app" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://prontomype.github.io/MVP/" target="_blank" rel="noopener noreferrer">MVP</a></div>
-      <small>© 2026 CheckAI. Primera versión de landing page.</small>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
-</body>
-</html>
+<script src="script.js?v=12"></script></body></html>
