@@ -90,3 +90,11 @@ summary:after{flex:none}
 @media(max-width:900px){.access{margin-left:auto}}
 @media(max-width:600px){.contact-link{display:none}.mobile-contact{display:block}.access .btn{padding-inline:12px}}
 @media(max-width:370px){.access .btn{padding-inline:9px}}
+
+/* Lema de portada */
+.cover{container-type:inline-size}
+.slogan{position:absolute;inset:83.45% 13.6% 2.85%;border:.42cqw solid white;border-radius:20cqw;box-shadow:0 0 1.5cqw cyan,inset 0 0 2cqw #00bfff;display:flex;align-items:center;justify-content:center;gap:2.4cqw;background:linear-gradient(110deg,#064d9d,#001c51 32%,#001747 77%,#0058ab);color:white;line-height:1.04;font-size:3.34cqw;font-weight:800;font-style:italic;letter-spacing:-.08cqw;white-space:nowrap;font-family:Manrope,Arial,sans-serif}
+.slogan svg{width:9cqw;flex:none}
+.slogan span{padding-left:2.6cqw;border-left:.3cqw solid #fff9}
+.slogan strong{display:block;color:#ffef00;font-weight:800;font-size:4.7cqw}
+#solucion{border-top:1px solid #00f2f538}
