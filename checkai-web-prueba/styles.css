@@ -73,3 +73,13 @@ footer{background:#001338}
 summary{display:flex;justify-content:space-between;align-items:center;gap:12px}
 summary:after{flex:none}
 :focus-visible{outline:3px solid #00b9d1;outline-offset:4px}
+
+/* El día a día de una MYPE */
+#retos{position:relative;isolation:isolate}
+#retos::before{content:"";position:absolute;inset:0 calc((100% - 100vw)/2);z-index:-1;background:linear-gradient(115deg,#043575 0%,#001b50 54%,#001238 100%);border-block:1px solid #00f2f538}
+#retos .negocio{box-shadow:0 16px 42px #000b284d,0 0 0 1px #00f2f540}
+#retos h2,#retos strong{color:#fff}
+#retos .ejemplo,#retos em{color:var(--cyan)}
+#retos .ejemplo::after{content:"";display:block;width:52px;height:3px;border-radius:4px;background:#ffed00;margin-top:8px}
+#retos p,#retos li{color:#e1eeff}
+#retos li::before{background:var(--cyan);color:var(--night)}
