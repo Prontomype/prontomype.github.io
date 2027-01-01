@@ -57,6 +57,7 @@ form.onsubmit=async e=>{
     }
     if(!response.ok||result.mode!=="registered"||!result.id||!result.copy)throw Error();
     receipt=result;
+    displayPDF(result.pdf);
     byId("copy").textContent=receipt.copy;
     byId("summary").textContent=receipt.id+" · "+new Date(receipt.date).toLocaleString("es-PE",{timeZone:"America/Lima"})+" (Lima)";
     form.reset();lastSubmission="";
@@ -66,11 +67,34 @@ form.onsubmit=async e=>{
     byId("status").textContent="No pudimos confirmar el registro. Reintenta sin modificar los datos ni recargar la página para evitar duplicados. Si el problema continúa, escribe a checkai.app@gmail.com.";
   }finally{clearTimeout(timer);busy=false;byId("all").disabled=false}
 };
+let pdfUrl;
+function displayPDF(base64){
+  try{
+    if(!base64)throw Error();
+    const bytes=Uint8Array.from(atob(base64),c=>c.charCodeAt(0));
+    pdfUrl=URL.createObjectURL(new Blob([bytes],{type:"application/pdf"}));
+    if(navigator.pdfViewerEnabled && window.innerWidth>=850){
+      const frame=document.createElement("iframe");
+      frame.title="Constancia de reclamación en PDF";
+      frame.src=pdfUrl+"#toolbar=0&view=FitH";
+      frame.style.cssText="width:100%;aspect-ratio:595/860;border:0;margin:20px 0";
+      byId("preview").append(frame);
+    }
+  }catch{
+    // An older API response must not make a confirmed submission appear to have failed.
+    byId("save").hidden=true;
+    byId("print").textContent="Imprimir constancia";
+    byId("copy").parentElement.open=true;
+  }
+}
 byId("save").onclick=()=>{
   const link=document.createElement("a");
-  link.href=URL.createObjectURL(new Blob(["\uFEFF",receipt.copy],{type:"text/plain;charset=utf-8"}));
-  link.download=receipt.id+".txt";link.click();
-  setTimeout(()=>URL.revokeObjectURL(link.href),30000);
+  link.href=pdfUrl;
+  link.download=receipt.id+".pdf";
+  link.click();
 };
-byId("print").onclick=()=>window.print();
+byId("print").onclick=()=>{
+  if(pdfUrl)window.open(pdfUrl,"_blank","noopener,noreferrer");
+  else window.print();
+};
 send.disabled=false;
