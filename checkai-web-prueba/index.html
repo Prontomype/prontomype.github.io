@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071345'/%3E%3Crect x='11' y='20' width='42' height='30' rx='13' fill='%2313c6ef'/%3E%3Crect x='16' y='25' width='32' height='20' rx='9' fill='%232f36d8'/%3E%3Ccircle cx='25' cy='35' r='3' fill='white'/%3E%3Ccircle cx='39' cy='35' r='3' fill='white'/%3E%3Cpath d='M32 20V12' stroke='%2313c6ef' stroke-width='4'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%2313c6ef'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v=8">
+  <link rel="stylesheet" href="styles.css?v=9">
 </head>
 <body id="inicio">
 <header><div class="wrap bar">
@@ -25,10 +25,19 @@
 <p>Controla tus ventas, compras e inventario en un solo lugar. La IA de CheckAI te ayuda a entender tus números y decidir qué hacer después.</p>
 <div class="actions"><a class="btn" href="#planes">Ver planes <span>↓</span></a><a class="video" href="#video"><i>▶</i> Ver presentación</a></div></div>
 <div class="cover"><img class="shop" src="../checkai-web/assets/hero-checkai.webp" alt="Emprendedora consultando CheckAI en su teléfono junto a una laptop" width="1100" height="1100" fetchpriority="high"><img class="panel" src="panel-inicio.svg" width="600" height="470" alt="Panel de inicio de CheckAI con ventas, compras, inventario, utilidad y clientes"></div></div></section>
-<section class="wrap block split" id="retos"><div class="photo"><img src="gestion.webp" alt="Panadero revisando sus cuentas" loading="lazy"></div>
-<div><label>El día a día de una MYPE</label><h2>¿Qué frena a los negocios en el Perú?</h2>
-<p>Cuando las ventas quedan en un cuaderno y los gastos en otro, cuesta saber cuánto queda al final del mes.</p>
-<ul><li>Pocos procesos digitales</li><li>Dificultad para controlar la operación</li><li>Falta de conocimientos de gestión</li><li>Barreras para acceder a financiamiento</li></ul></div></section>
+<section class="wrap block split" id="retos" aria-labelledby="dia-titulo">
+  <img class="negocio" src="negocio-checkai.png" alt="Emprendedora con CheckAI en su celular. Ventas, inventarios, facturación y reportes." width="899" height="901" loading="lazy">
+  <div>
+    <span class="ejemplo">El día a día de una MYPE</span>
+    <h2 id="dia-titulo">¿Cuánto vendiste hoy y <em>cuánto te falta cobrar?</em></h2>
+    <p>Imagina que tienes una bodega. Así puedes usar CheckAI al cerrar el día.</p>
+    <ul>
+      <li><div><strong>Revisa tus ventas</strong>Vendiste S/ 500 en total. Recibiste S/ 300 en efectivo y S/ 150 por Yape.</div></li>
+      <li><div><strong>Identifica quién te debe</strong>Los S/ 50 que faltan son de una venta al fiado. Revisa qué cliente tiene ese pago pendiente.</div></li>
+      <li><div><strong>Decide qué comprar mañana</strong>Te quedan 4 botellas de agua y sueles vender 12 al día. Necesitas reponer al menos 8.</div></li>
+    </ul>
+  </div>
+</section>
 <section id="solucion" class="dark"><div class="wrap block split"><div><label>La solución</label><h2>Todo tu negocio <em>en un solo lugar</em></h2>
 <p>Registra compras y ventas, revisa tu inventario y lleva las cuentas de tus clientes desde el celular o la computadora.</p>
 <details open><summary>Aumenta tus ventas</summary>Identifica qué productos se venden más y prepara campañas con ayuda de la IA.</details>
