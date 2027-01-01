@@ -109,6 +109,8 @@ summary:after{flex:none}
 @media(max-width:1090px){.foot{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 22px}}
 @media(max-width:590px){.foot{grid-template-columns:1fr;gap:28px}.foot .brand{margin-bottom:14px}.foot h3{margin-bottom:10px}}
 
-.foot .legal .book-link{display:inline-flex;align-items:center;gap:12px;padding:12px 15px;margin-top:22px;border-radius:9px;background:#fff;color:#0058a9;text-decoration:none;text-transform:uppercase;font-size:13px;font-weight:800;line-height:1.35;letter-spacing:.025em}
-.foot .legal .book-link span{color:inherit}
+.foot .legal .book-link{display:inline-flex;align-items:center;background:#fff;text-decoration:none;box-sizing:border-box;gap:5px;padding:4px 7px;min-height:34px;margin-top:12px;border:1px solid #3156cb;border-radius:7px;color:#2346bc;font-size:12px;font-weight:600;line-height:1.4;letter-spacing:normal;text-transform:none;text-align:left}
+.foot .legal .book-link svg{width:15px;height:15px;flex:none}
+.foot .legal .book-link span{font:inherit;color:inherit}
+@media(pointer:coarse){.foot .legal .book-link{min-height:40px}}
 .foot .legal .book-link:hover{background:#d6fbff;opacity:1}
