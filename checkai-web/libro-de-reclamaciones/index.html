@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es-PE"><head><meta name="referrer" content="no-referrer"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Libro de Reclamaciones Virtual | CheckAI</title>
+<meta name="robots" content="noindex"><meta name="theme-color" content="#001748">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071345'/%3E%3Crect x='11' y='20' width='42' height='30' rx='13' fill='%2313c6ef'/%3E%3Crect x='16' y='25' width='32' height='20' rx='9' fill='%232f36d8'/%3E%3Ccircle cx='25' cy='35' r='3' fill='white'/%3E%3Ccircle cx='39' cy='35' r='3' fill='white'/%3E%3Cpath d='M32 20V12' stroke='%2313c6ef' stroke-width='4'/%3E%3Ccircle cx='32' cy='10' r='4' fill='%2313c6ef'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../terminos-y-condiciones/legal.css"><link rel="stylesheet" href="libro.css">
+</head><body id="arriba">
+<header><div class="wrap bar"><a class="brand" href="../" aria-label="CheckAI, inicio"><svg viewBox="0 0 42 38" aria-hidden="true"><g fill="currentColor"><circle cx="21" cy="5" r="4"/><path d="M19 6h4v8h-4z"/><rect x="2" y="13" width="38" height="22" rx="11" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="14" cy="24" r="3"/><circle cx="28" cy="24" r="3"/></g></svg>Check<b>AI</b></a><a href="../" class="back">← Volver a CheckAI</a></div></header>
+<main>
+<div class="intro"><div class="wrap"><div class="meta">ATENCIÓN AL CONSUMIDOR</div>
+<h1>Libro de Reclamaciones <em>Virtual</em></h1>
+<p>Registra tu reclamo o queja y conserva una copia con el número y la fecha de registro.</p></div></div>
+<div class="wrap layout">
+<aside>
+<h2>Proveedor</h2><strong>CHECKAI TECH SOLUTIONS S.A.C.</strong>
+<dl><dt>RUC</dt><dd>Pendiente de asignación</dd><dt>Domicilio</dt><dd>Lima, Perú. Dirección completa pendiente.</dd>
+<dt>Canal</dt><dd><a href="../">CheckAI · Web</a></dd><dt>Contacto</dt><dd><a href="mailto:checkai.app@gmail.com">checkai.app@gmail.com</a></dd></dl>
+<h3>Plazo de respuesta</h3>
+<p>Recibirás una respuesta por correo en un máximo de <strong>15 días hábiles</strong>. El plazo es improrrogable.</p>
+</aside>
+<article>
+<form id="book" method="post" action="https://ihrhhbillgugwaneaszg.supabase.co/functions/v1/consumer-book">
+<h2>Hoja de reclamación</h2><p>Completa los campos obligatorios marcados con *. El número y la fecha se asignan al registrar tu solicitud.</p>
+<noscript>Activa JavaScript para registrar la solicitud o escríbenos a checkai.app@gmail.com.</noscript>
+<fieldset id="all">
+<fieldset><legend><span>1.</span> Datos del consumidor</legend>
+<label>Nombres y apellidos *<input name="name" autocomplete="name" required maxlength="150"></label>
+<div class="pair"><label>Tipo de documento *<select name="kind" required><option>DNI</option><option value="CE">Carné de extranjería</option><option>Pasaporte</option><option>RUC</option><option>Otro</option></select></label>
+<label>Número de documento *<input name="doc" maxlength="20" required pattern="[0-9]{8}" title="Ingresa los 8 dígitos de tu DNI" inputmode="numeric"></label></div>
+<label>Domicilio *<input name="address" autocomplete="street-address" maxlength="250" required placeholder="Dirección, distrito, provincia y departamento"></label>
+<div class="pair"><label>Correo electrónico *<input name="email" type="email" autocomplete="email" maxlength="180" required></label>
+<label>Teléfono *<input name="phone" type="tel" autocomplete="tel" minlength="6" maxlength="24" required></label></div>
+<label>Confirma tu correo *<input type="email" name="repeat" required maxlength="180"></label>
+<label class="choice"><input name="minor" type="checkbox">El consumidor es menor de edad.</label>
+<label id="guardian" hidden>Nombre del padre, madre o representante *<input name="guardian" maxlength="160"></label>
+</fieldset>
+<fieldset><legend><span>2.</span> Servicio contratado</legend>
+<label>Nombre del servicio o plan *<input name="service" maxlength="200" required placeholder="Por ejemplo, suscripción al plan Base"></label>
+<label>Monto reclamado en soles (S/) *<input name="amount" inputmode="decimal" required maxlength="13" pattern="[0-9]{1,10}([.,][0-9]{1,2})?" placeholder="0.00" aria-describedby="hint"></label>
+<small id="hint">Indica 0 si no reclamas un monto de dinero.</small>
+</fieldset>
+<fieldset><legend><span>3.</span> Tipo de solicitud *</legend>
+<label class="choice box"><input type="radio" name="type" value="Reclamo" required><span><b>Reclamo</b> No estás conforme con el producto o servicio contratado.</span></label>
+<label class="choice box"><input type="radio" name="type" value="Queja" required><span><b>Queja</b> No estás conforme con la atención recibida u otro aspecto ajeno al producto o servicio.</span></label>
+</fieldset>
+<fieldset><legend><span>4.</span> Detalle y pedido</legend>
+<label>¿Qué ocurrió? *<textarea rows="5" name="detail" maxlength="4000" required placeholder="Indica la fecha, qué sucedió y los datos de la operación."></textarea></label>
+<small>No incluyas contraseñas, códigos de acceso ni datos de tarjetas.</small>
+<label>¿Qué solución solicitas? *<textarea rows="4" name="request" maxlength="3000" required></textarea></label>
+</fieldset>
+<div hidden><input name="website" tabindex="-1" autocomplete="off"></div>
+<p>Usaremos tus datos para registrar y atender tu solicitud y enviar la constancia al correo indicado. Consulta la <a href="https://check-ai-demo.pages.dev/politica-privacidad" target="_blank" rel="noopener">Política de privacidad</a>.</p>
+<label class="choice"><input name="confirm" type="checkbox" required>Confirmo que los datos son correctos y deseo presentar esta solicitud. *</label>
+<button id="send" type="submit" disabled>Registrar reclamación</button>
+</fieldset>
+<p id="status" role="status" aria-live="polite"></p>
+</form>
+<div id="receipt" hidden>
+<h2 id="success" tabindex="-1">Solicitud registrada</h2>
+<p id="summary"></p><p>Guarda tu constancia. Hemos programado el envío de una copia a tu correo. Si no llega, revisa la carpeta de spam o escríbenos indicando el número de registro.</p>
+<div class="pair"><button id="save">Descargar constancia</button><button id="print">Imprimir o guardar en PDF</button></div>
+<pre id="copy"></pre><a href="../">Volver a CheckAI</a>
+</div>
+<p class="note">Presentar un reclamo no impide acudir a otras vías de solución de controversias ni es requisito previo para interponer una denuncia ante el INDECOPI.</p>
+</article></div></main>
+<footer><div class="wrap bar"><a class="brand" href="../" aria-label="CheckAI, inicio"><svg viewBox="0 0 42 38" aria-hidden="true"><g fill="currentColor"><circle cx="21" cy="5" r="4"/><path d="M19 6h4v8h-4z"/><rect x="2" y="13" width="38" height="22" rx="11" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="14" cy="24" r="3"/><circle cx="28" cy="24" r="3"/></g></svg>Check<b>AI</b></a><a href="https://check-ai-demo.pages.dev/politica-privacidad">Políticas de privacidad</a><a href="../#contacto">Contacto</a></div></footer>
+<script src="libro.js"></script></body></html>

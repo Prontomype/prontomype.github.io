@@ -1,0 +1,33 @@
+.intro h1 em{display:inline;font-size:inherit}
+.intro p{max-width:680px;letter-spacing:0;font-size:17px}
+aside{overflow-wrap:anywhere;font-size:15px}
+aside h2{font-size:23px}
+aside dl{display:block;padding:14px;font-size:15px}
+dt{padding:5px 0 0}
+dd{padding:0 0 6px}
+aside h3{margin:18px 0 6px;color:var(--ink)}
+article{padding:clamp(18px,3vw,42px)}
+fieldset{padding:0;border:0;min-width:0;margin:0}
+fieldset fieldset{margin:0 0 26px;padding:0 0 26px;border-bottom:1px solid #d5e5f2}
+legend{font-weight:700;font-size:21px;color:var(--ink);line-height:1.35;padding:0}
+legend span{color:#007584}
+label{display:block;font-size:15px;color:var(--ink);font-weight:600;margin-top:16px}
+input,select,textarea{display:block;min-width:0;width:100%;margin:6px 0 0;font:400 16px/1.5 "Segoe UI",Arial,sans-serif;padding:11px 12px;color:var(--ink);border:1px solid #aec5dd;background:#f9fcff;border-radius:10px}
+textarea{resize:vertical}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+small{display:block;float:none;color:#465b76;font-size:14px}
+.choice{display:flex;align-items:flex-start;gap:12px;cursor:pointer;font-weight:400}
+.choice input{width:20px;height:20px;flex:none;margin:3px 0 0;accent-color:#004abe}
+.box{padding:16px;border:1px solid #c9daed;border-radius:12px}
+.box:has(:checked){background:#e5faff;border-color:#008896}
+.box b{display:block;font-size:17px}
+button{font-size:16px;min-height:50px}
+button:disabled{opacity:.7;cursor:wait}
+#status:not(:empty){padding:12px;background:#fff2da;border-radius:8px;margin:12px 0}
+#summary{font-size:20px;font-weight:bold;color:#006c78}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.6 "Segoe UI",Arial,sans-serif;padding:20px;background:#eef8ff;border-radius:12px}
+.note{font-size:14px;margin-top:24px;color:#425675}
+[hidden]{display:none!important}
+@media(max-width:850px){aside{font-size:14px}aside dl{display:grid;grid-template-columns:34% 1fr;padding:12px;gap:4px}aside dt,aside dd{padding:0}}
+@media(max-width:620px){.pair{display:block}.intro p{font-size:15px}aside dl{display:block}aside dd{margin-bottom:7px}legend{font-size:19px}}
+@media print{.pair,button,#receipt>a,#receipt>p,#receipt h2,.intro{display:none}pre{padding:0;font-size:11pt;background:white}}
