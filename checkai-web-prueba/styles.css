@@ -114,3 +114,6 @@ summary:after{flex:none}
 .foot .legal .book-link span{font:inherit;color:inherit}
 @media(pointer:coarse){.foot .legal .book-link{min-height:40px}}
 .foot .legal .book-link:hover{background:#d6fbff;opacity:1}
+
+.foot .contact-links .line{display:flex;align-items:center;gap:8px}
+.foot .contact-links svg{width:19px;height:19px;flex:none;color:var(--cyan)}
